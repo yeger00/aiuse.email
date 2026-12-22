@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aiuse.email: let AI agents use your Gmail, with you in charge</title>
+<meta name="description" content="aiuse.email lets AI agents such as Claude use your Gmail through your phone or your browser, which hold the Google sign-in, enforce your rules and ask you before anything is sent.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/">aiuse.email</a>
+  <nav><a href="#how">How it works</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+
+<main><div class="wrap">
+  <h1>Let AI agents use your Gmail, with you in charge.</h1>
+  <p class="lede">aiuse.email connects AI agents, such as Claude and other MCP clients, to your Gmail. It runs in a browser tab on your computer or in the phone app. That tab or app keeps the Google sign-in, decides what each agent may do, and asks you before any email leaves your account.</p>
+
+  <p><a class="cta" href="app/">Open aiuse.email in this browser</a> <span class="meta">Nothing to install: keep the tab open on an always-on computer. Or use the phone app.</span></p>
+
+  <h2 id="how">How it works</h2>
+  <ol class="steps">
+    <li><b>Open aiuse.email in your browser, or install the phone app.</b>Set up your own free Google sign-in client (about five minutes, guided), then sign in with Google. The access token stays in your browser or on your phone and is never sent to us or to any agent.</li>
+    <li><b>Create an agent.</b>Each agent gets its own private address. You give that address to the AI tool you want to use, for example Claude.</li>
+    <li><b>The agent works through your browser or phone.</b>Its requests reach them through our relay, which passes encrypted traffic along without being able to read it. They check each request against your rules and then call Gmail.</li>
+    <li><b>You approve what matters.</b>An agent can search and read mail and write drafts. Sending, replying, forwarding, moving mail to the trash and changing filters wait for your approval.</li>
+    <li><b>You stay in control.</b>See what each agent did, and revoke an agent at any time. Its access ends immediately.</li>
+  </ol>
+
+  <h2>How aiuse.email uses your Google data</h2>
+  <p>aiuse.email asks Google for these permissions:</p>
+  <div class="table-scroll"><table>
+    <tr><th>Permission</th><th>Why aiuse.email needs it</th></tr>
+    <tr><td>Your email address (<code>openid</code>, <code>email</code>)</td><td>To show which Google account is connected, and to confirm it is you when you connect a new agent.</td></tr>
+    <tr><td>Read, compose and send email, and manage labels (<code>gmail.modify</code>)</td><td>So the agents you connect can search and read your mail, write drafts, label and archive messages, and, after you approve, send, reply, forward or move mail to the trash. aiuse.email cannot permanently delete mail.</td></tr>
+  </table></div>
+  <p>Your mail is handled in your browser or on your phone. aiuse.email's servers never store or see the contents of your mail or your Google tokens. Mail that an agent reads is sent to that agent, which is a service you choose and connect yourself.</p>
+  <p class="note">aiuse.email's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Read the <a href="privacy.html">privacy policy</a> for details.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or problems: <a href="mailto:support@aiuse.email">support@aiuse.email</a>.</p>
+</div></main>
+
+<footer><div class="wrap">
+  <span>aiuse.email</span>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="terms.html">Terms of service</a>
+  <a href="mailto:support@aiuse.email">support@aiuse.email</a>
+</div></footer>
+</body>
+</html>
