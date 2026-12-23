@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>aiuse.email: let AI agents use your Gmail, with you in charge</title>
-<meta name="description" content="aiuse.email lets AI agents such as Claude use your Gmail through your phone or your browser, which hold the Google sign-in, enforce your rules and ask you before anything is sent.">
+<meta name="description" content="Let AI agents such as Claude use your Gmail. Your phone or browser keeps the Google sign-in, enforces your rules and asks you before anything is sent.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,32 +14,58 @@
 </div></header>
 
 <main><div class="wrap">
-  <h1>Let AI agents use your Gmail, with you in charge.</h1>
-  <p class="lede">aiuse.email connects AI agents, such as Claude and other MCP clients, to your Gmail. It runs in a browser tab on your computer or in the phone app. That tab or app keeps the Google sign-in, decides what each agent may do, and asks you before any email leaves your account.</p>
+  <section class="hero">
+    <h1>Your AI uses Gmail.<br>You keep the keys.</h1>
+    <p class="lede">Agents like Claude read and write your mail. Your Google sign-in never leaves your device.</p>
+    <a class="cta" href="app/">Start in your browser</a>
+  </section>
 
-  <p><a class="cta" href="app/">Open aiuse.email in this browser</a> <span class="meta">Nothing to install: keep the tab open on an always-on computer. Or use the phone app.</span></p>
+  <figure class="flow" aria-label="The AI agent asks your device, your device uses Gmail. The Google key stays on your device.">
+    <div class="node">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 7V4M9 12h.01M15 12h.01M9 16h6"/></svg>
+      <b>AI agent</b>
+      <span>asks</span>
+    </div>
+    <div class="arrow" aria-hidden="true"></div>
+    <div class="node you">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2 2M14 9l2 2"/></svg>
+      <b>Your phone or browser</b>
+      <span>holds the key · checks your rules · asks you</span>
+    </div>
+    <div class="arrow" aria-hidden="true"></div>
+    <div class="node">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <b>Gmail</b>
+      <span>does it</span>
+    </div>
+  </figure>
+
+  <ul class="values">
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+      <b>You approve</b>
+      <span>Nothing is sent without a tap from you.</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+      <b>No token leaks</b>
+      <span>Agents and our servers never see your Google key.</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></svg>
+      <b>Your rules</b>
+      <span>Choose what each agent may read and send. Revoke anytime.</span>
+    </li>
+  </ul>
 
   <h2 id="how">How it works</h2>
   <ol class="steps">
-    <li><b>Open aiuse.email in your browser, or install the phone app.</b>Set up your own free Google sign-in client (about five minutes, guided), then sign in with Google. The access token stays in your browser or on your phone and is never sent to us or to any agent.</li>
-    <li><b>Create an agent.</b>Each agent gets its own private address. You give that address to the AI tool you want to use, for example Claude.</li>
-    <li><b>The agent works through your browser or phone.</b>Its requests reach them through our relay, which passes encrypted traffic along without being able to read it. They check each request against your rules and then call Gmail.</li>
-    <li><b>You approve what matters.</b>An agent can search and read mail and write drafts. Sending, replying, forwarding, moving mail to the trash and changing filters wait for your approval.</li>
-    <li><b>You stay in control.</b>See what each agent did, and revoke an agent at any time. Its access ends immediately.</li>
+    <li><b>Open aiuse.email</b><span>In your browser, or the phone app.</span></li>
+    <li><b>Sign in with Google</b><span>The key stays with you.</span></li>
+    <li><b>Give Claude its address</b><span>It asks, you decide.</span></li>
   </ol>
 
-  <h2>How aiuse.email uses your Google data</h2>
-  <p>aiuse.email asks Google for these permissions:</p>
-  <div class="table-scroll"><table>
-    <tr><th>Permission</th><th>Why aiuse.email needs it</th></tr>
-    <tr><td>Your email address (<code>openid</code>, <code>email</code>)</td><td>To show which Google account is connected, and to confirm it is you when you connect a new agent.</td></tr>
-    <tr><td>Read, compose and send email, and manage labels (<code>gmail.modify</code>)</td><td>So the agents you connect can search and read your mail, write drafts, label and archive messages, and, after you approve, send, reply, forward or move mail to the trash. aiuse.email cannot permanently delete mail.</td></tr>
-  </table></div>
-  <p>Your mail is handled in your browser or on your phone. aiuse.email's servers never store or see the contents of your mail or your Google tokens. Mail that an agent reads is sent to that agent, which is a service you choose and connect yourself.</p>
-  <p class="note">aiuse.email's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Read the <a href="privacy.html">privacy policy</a> for details.</p>
-
-  <h2>Contact</h2>
-  <p>Questions or problems: <a href="mailto:support@aiuse.email">support@aiuse.email</a>.</p>
+  <p class="note">Mail is handled only on your device; our relay passes encrypted traffic it cannot read. aiuse.email's use of Google data follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. See the <a href="privacy.html">privacy policy</a>.</p>
 </div></main>
 
 <footer><div class="wrap">
